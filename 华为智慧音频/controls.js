@@ -27,7 +27,7 @@
    if(show){panel.style.maxHeight=Math.max(96,innerHeight-btn.getBoundingClientRect().bottom-24)+'px';(current||items[0]).focus({preventScroll:true});(current||items[0]).scrollIntoView({block:'nearest'})}
    else if(restore)btn.focus({preventScroll:true})
  };
- for(const [title,id] of [['首次进入','s01'],...d.routes]){
+ for(const [title,id] of [[d.first||'首次进入','s01'],...d.routes]){
    const group=branches.has(id)?'子流程':'主流程';
    if(lastGroup!==group){panel.append(el('div','route-label',group));lastGroup=group}
    const item=el('button','route-item');item.setAttribute('role','menuitem');item.tabIndex=-1;item.dataset.target=id;

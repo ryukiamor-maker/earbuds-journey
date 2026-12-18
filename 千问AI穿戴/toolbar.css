@@ -27,7 +27,9 @@
 @media(prefers-reduced-motion:no-preference){.route-list:not([hidden]){animation:show-routes .18s var(--ease)}}
 @keyframes show-routes{from{opacity:0;transform:translateY(-4px) scale(.98)}}
 @media(max-width:1060px){.review-bar{padding:9px 12px}.product{padding:6px;gap:5px}.product-label span{max-width:158px}}
-@media(max-width:970px){.product span{display:none}.product .brand{width:24px;height:24px}}
+@media(max-width:1070px){.product span{display:none}.product .brand{width:24px;height:24px}}
 @media(max-width:755px){.review-bar{flex-direction:column;align-items:stretch;gap:8px;padding:9px 12px}.review-bar .header-actions{justify-content:space-between}.product span{display:inline}.directory{position:static;margin-left:auto}.route-list{top:calc(100% + 4px);right:12px}.review-bar .journey-title{gap:7px}.review-bar .product-label span{max-width:calc(100vw - 68px)}}
-@media(max-width:610px){.product span,.directory:before{display:none}.product{padding:4px}.product .brand{width:26px;height:26px}.directory{margin:0}.review-bar .header-actions{gap:2px}.review-bar .product-label span{max-width:calc(100vw - 68px)}}
+@media(max-width:700px){.product span,.directory:before{display:none}.product{padding:4px}.product .brand{width:26px;height:26px}.directory{margin:0}.review-bar .header-actions{gap:2px}.review-bar .product-label span{max-width:calc(100vw - 68px)}}
 @media(max-width:370px){.product{padding:2px}.directory-button{gap:4px;padding:0 7px}.product-label h1{font-size:12px}.review-bar .product-label span{max-width:100px}}
+
+@media(max-width:355px){.product .brand{width:22px;height:22px}.review-bar{padding-inline:7px}.review-bar .theme-switch{gap:0}.review-bar .theme-option{min-width:28px;width:28px}}
